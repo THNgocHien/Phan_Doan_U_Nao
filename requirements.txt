@@ -1,0 +1,7 @@
+streamlit
+numpy
+nibabel
+opencv-python-headless
+scipy
+pillow
+matplotlib
